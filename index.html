@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f3">
+  <meta name="description" content="六组汉堡叠放实验展示机器人上下文学习的过程。每组以当次真人示范为上下文，展示机械臂如何读取意图并完成叠放。">
+  <title>CES ICL · 从示范到执行</title>
+  <link rel="stylesheet" href="./style.css?v=6">
+  <script src="./showcase.js?v=2" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="至简动力 · CES ICL 首页">
+        <span class="brand-mark" aria-hidden="true"></span>
+        CES <b>/</b> ICL
+      </a>
+      <nav aria-label="主导航"><a href="#experiments">实验记录 <span aria-hidden="true">↓</span></a></nav>
+    </div>
+  </header>
+  <main id="top" class="wrap">
+    <section class="intro" aria-labelledby="intro-title">
+      <div class="intro-copy">
+        <p class="eyebrow"><i></i> IN-CONTEXT LEARNING</p>
+        <h1 id="intro-title">从示范到执行<span>。</span></h1>
+        <h2 class="flow-title" id="flow-title">演示流程</h2>
+        <ol class="demo-flow" aria-labelledby="flow-title">
+          <li><strong>真人示范</strong><p>选取食材，亲手叠出一个汉堡。</p></li>
+          <li><strong>读取意图</strong><p>从这次示范中读出人想怎样搭配和叠放食材。</p></li>
+          <li><strong>机器人执行</strong><p>机械臂参照示范，在自己的工作台上完成叠放。</p></li>
+        </ol>
+      </div>
+      <figure class="apparatus">
+        <img src="./media/apparatus.webp" width="720" height="362" alt="从实验录像提取的机械臂夹取芝士片的线稿">
+        <figcaption><span class="fig-code">FIG. A</span> 桌面机械臂</figcaption>
+        <span class="reticle" aria-hidden="true"></span>
+      </figure>
+    </section>
+
+    <section id="experiments" aria-labelledby="experiments-title">
+      <div class="gallery-head">
+        <div><h2 id="experiments-title">实验记录</h2><p>左右画面按拿起和落盘的时刻对齐。点击食材名称，可跳到对应动作。</p></div>
+        <label class="continuous"><input id="continuous" type="checkbox" checked> 连续播放</label>
+      </div>
+      <article class="experiment" id="run-1" aria-labelledby="title-1">
+        <div class="run-info">
+          <p class="case-index">EXPERIMENT 01 / 06</p>
+          <h3 id="title-1">番茄先于芝士</h3>
+          <p class="step-heading">取放顺序</p>
+          <ol class="steps" aria-label="点击跳到相应动作">
+            <li><button type="button" data-start="0" aria-label="跳到第 1 步，底包"><span>01</span> 底包</button></li>
+            <li><button type="button" data-start="4" aria-label="跳到第 2 步，番茄"><span>02</span> 番茄</button></li>
+            <li><button type="button" data-start="8" aria-label="跳到第 3 步，芝士"><span>03</span> 芝士</button></li>
+            <li><button type="button" data-start="12" aria-label="跳到第 4 步，肉饼"><span>04</span> 肉饼</button></li>
+            <li><button type="button" data-start="16" aria-label="跳到第 5 步，生菜"><span>05</span> 生菜</button></li>
+            <li><button type="button" data-start="20" aria-label="跳到第 6 步，紫甘蓝"><span>06</span> 紫甘蓝</button></li>
+            <li><button type="button" data-start="24" aria-label="跳到第 7 步，顶包"><span>07</span> 顶包</button></li>
+          </ol>
+          <a class="source" href="./media/console-1.mp4" target="_blank" rel="noopener">完整终端录屏 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="screen">
+          <div class="camera-labels" aria-hidden="true"><span><i></i>真人示范 <small>HUMAN</small></span><span><i></i>机器人执行 <small>ROBOT</small></span></div>
+          <video controls playsinline muted preload="none" width="1280" height="480" poster="./media/aligned-1.jpg?v=3" aria-label="实验 1，真人示范与机器人执行的动作对照" src="./media/aligned-1.mp4?v=3"></video>
+        </div>
+      </article>
+      <article class="experiment" id="run-2" aria-labelledby="title-2">
+        <div class="run-info">
+          <p class="case-index">EXPERIMENT 02 / 06</p>
+          <h3 id="title-2">肉饼先于芝士</h3>
+          <p class="step-heading">取放顺序</p>
+          <ol class="steps" aria-label="点击跳到相应动作">
+            <li><button type="button" data-start="0" aria-label="跳到第 1 步，底包"><span>01</span> 底包</button></li>
+            <li><button type="button" data-start="4" aria-label="跳到第 2 步，肉饼"><span>02</span> 肉饼</button></li>
+            <li><button type="button" data-start="8" aria-label="跳到第 3 步，生菜"><span>03</span> 生菜</button></li>
+            <li><button type="button" data-start="12" aria-label="跳到第 4 步，芝士"><span>04</span> 芝士</button></li>
+            <li><button type="button" data-start="16" aria-label="跳到第 5 步，番茄"><span>05</span> 番茄</button></li>
+            <li><button type="button" data-start="20" aria-label="跳到第 6 步，紫甘蓝"><span>06</span> 紫甘蓝</button></li>
+            <li><button type="button" data-start="24" aria-label="跳到第 7 步，顶包"><span>07</span> 顶包</button></li>
+          </ol>
+          <a class="source" href="./media/console-2.mp4" target="_blank" rel="noopener">完整终端录屏 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="screen">
+          <div class="camera-labels" aria-hidden="true"><span><i></i>真人示范 <small>HUMAN</small></span><span><i></i>机器人执行 <small>ROBOT</small></span></div>
+          <video controls playsinline muted preload="none" width="1280" height="480" poster="./media/aligned-2.jpg?v=3" aria-label="实验 2，真人示范与机器人执行的动作对照" src="./media/aligned-2.mp4?v=3"></video>
+        </div>
+      </article>
+      <article class="experiment" id="run-3" aria-labelledby="title-3">
+        <div class="run-info">
+          <p class="case-index">EXPERIMENT 03 / 06</p>
+          <h3 id="title-3">生菜与番茄</h3>
+          <p class="step-heading">取放顺序</p>
+          <ol class="steps" aria-label="点击跳到相应动作">
+            <li><button type="button" data-start="0" aria-label="跳到第 1 步，底包"><span>01</span> 底包</button></li>
+            <li><button type="button" data-start="4" aria-label="跳到第 2 步，生菜"><span>02</span> 生菜</button></li>
+            <li><button type="button" data-start="8" aria-label="跳到第 3 步，番茄"><span>03</span> 番茄</button></li>
+            <li><button type="button" data-start="12" aria-label="跳到第 4 步，紫甘蓝"><span>04</span> 紫甘蓝</button></li>
+            <li><button type="button" data-start="16" aria-label="跳到第 5 步，顶包"><span>05</span> 顶包</button></li>
+          </ol>
+          <a class="source" href="./media/console-3.mp4" target="_blank" rel="noopener">完整终端录屏 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="screen">
+          <div class="camera-labels" aria-hidden="true"><span><i></i>真人示范 <small>HUMAN</small></span><span><i></i>机器人执行 <small>ROBOT</small></span></div>
+          <video controls playsinline muted preload="none" width="1280" height="480" poster="./media/aligned-3.jpg?v=3" aria-label="实验 3，真人示范与机器人执行的动作对照" src="./media/aligned-3.mp4?v=3"></video>
+        </div>
+      </article>
+      <article class="experiment" id="run-4" aria-labelledby="title-4">
+        <div class="run-info">
+          <p class="case-index">EXPERIMENT 04 / 06</p>
+          <h3 id="title-4">芝士与肉饼</h3>
+          <p class="step-heading">取放顺序</p>
+          <ol class="steps" aria-label="点击跳到相应动作">
+            <li><button type="button" data-start="0" aria-label="跳到第 1 步，底包"><span>01</span> 底包</button></li>
+            <li><button type="button" data-start="4" aria-label="跳到第 2 步，芝士"><span>02</span> 芝士</button></li>
+            <li><button type="button" data-start="8" aria-label="跳到第 3 步，肉饼"><span>03</span> 肉饼</button></li>
+            <li><button type="button" data-start="12" aria-label="跳到第 4 步，顶包"><span>04</span> 顶包</button></li>
+          </ol>
+          <a class="source" href="./media/console-4.mp4" target="_blank" rel="noopener">完整终端录屏 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="screen">
+          <div class="camera-labels" aria-hidden="true"><span><i></i>真人示范 <small>HUMAN</small></span><span><i></i>机器人执行 <small>ROBOT</small></span></div>
+          <video controls playsinline muted preload="none" width="1280" height="480" poster="./media/aligned-4.jpg?v=3" aria-label="实验 4，真人示范与机器人执行的动作对照" src="./media/aligned-4.mp4?v=3"></video>
+        </div>
+      </article>
+      <article class="experiment" id="run-5" aria-labelledby="title-5">
+        <div class="run-info">
+          <p class="case-index">EXPERIMENT 05 / 06</p>
+          <h3 id="title-5">以番茄收尾</h3>
+          <p class="step-heading">取放顺序</p>
+          <ol class="steps" aria-label="点击跳到相应动作">
+            <li><button type="button" data-start="0" aria-label="跳到第 1 步，底包"><span>01</span> 底包</button></li>
+            <li><button type="button" data-start="4" aria-label="跳到第 2 步，芝士"><span>02</span> 芝士</button></li>
+            <li><button type="button" data-start="8" aria-label="跳到第 3 步，生菜"><span>03</span> 生菜</button></li>
+            <li><button type="button" data-start="12" aria-label="跳到第 4 步，肉饼"><span>04</span> 肉饼</button></li>
+            <li><button type="button" data-start="16" aria-label="跳到第 5 步，紫甘蓝"><span>05</span> 紫甘蓝</button></li>
+            <li><button type="button" data-start="20" aria-label="跳到第 6 步，番茄"><span>06</span> 番茄</button></li>
+          </ol>
+          <a class="source" href="./media/console-5.mp4" target="_blank" rel="noopener">完整终端录屏 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="screen">
+          <div class="camera-labels" aria-hidden="true"><span><i></i>真人示范 <small>HUMAN</small></span><span><i></i>机器人执行 <small>ROBOT</small></span></div>
+          <video controls playsinline muted preload="none" width="1280" height="480" poster="./media/aligned-5.jpg?v=3" aria-label="实验 5，真人示范与机器人执行的动作对照" src="./media/aligned-5.mp4?v=3"></video>
+        </div>
+      </article>
+      <article class="experiment" id="run-6" aria-labelledby="title-6">
+        <div class="run-info">
+          <p class="case-index">EXPERIMENT 06 / 06</p>
+          <h3 id="title-6">紫甘蓝先于番茄</h3>
+          <p class="step-heading">取放顺序</p>
+          <ol class="steps" aria-label="点击跳到相应动作">
+            <li><button type="button" data-start="0" aria-label="跳到第 1 步，底包"><span>01</span> 底包</button></li>
+            <li><button type="button" data-start="4" aria-label="跳到第 2 步，紫甘蓝"><span>02</span> 紫甘蓝</button></li>
+            <li><button type="button" data-start="8" aria-label="跳到第 3 步，番茄"><span>03</span> 番茄</button></li>
+            <li><button type="button" data-start="12" aria-label="跳到第 4 步，芝士"><span>04</span> 芝士</button></li>
+            <li><button type="button" data-start="16" aria-label="跳到第 5 步，肉饼"><span>05</span> 肉饼</button></li>
+            <li><button type="button" data-start="20" aria-label="跳到第 6 步，生菜"><span>06</span> 生菜</button></li>
+            <li><button type="button" data-start="24" aria-label="跳到第 7 步，顶包"><span>07</span> 顶包</button></li>
+          </ol>
+          <a class="source" href="./media/console-6.mp4" target="_blank" rel="noopener">完整终端录屏 <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="screen">
+          <div class="camera-labels" aria-hidden="true"><span><i></i>真人示范 <small>HUMAN</small></span><span><i></i>机器人执行 <small>ROBOT</small></span></div>
+          <video controls playsinline muted preload="none" width="1280" height="480" poster="./media/aligned-6.jpg?v=3" aria-label="实验 6，真人示范与机器人执行的动作对照" src="./media/aligned-6.mp4?v=3"></video>
+        </div>
+      </article>
+    </section>
+  </main>
+  <footer class="wrap"><span>CES / ICL</span><a href="#top">返回顶部 ↑</a></footer>
+</body>
+</html>
